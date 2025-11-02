@@ -1,0 +1,60 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #dadae4;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: #ef5350;
+  color: white;
+  padding: 1.25rem;
+}
+
+input {
+  width: 80%;
+  max-width: 25rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: none;
+  font-size: 1rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem auto;
+  max-width: 25rem;
+  background: #7c3e3e;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.2);
+}
+
+li {
+  padding: 1rem;
+  border-bottom: 0.125rem solid #554545;
+  cursor: pointer;
+}
+
+li:hover {
+  background-color: #3c1c1c;
+}
+
+.hidden {
+  display: none;
+}
+
+#pokemon-info {
+  margin: 1.25rem auto;
+  background: #f87e7c;
+  max-width: 30rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+#pokemon-info img {
+  width: 9rem;
+  height: 9rem;
+}
